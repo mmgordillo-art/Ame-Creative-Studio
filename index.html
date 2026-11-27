@@ -160,9 +160,9 @@
             <div class="product-body">
               <span class="tag">Art on Plates</span>
               <h3>Taller</h3>
-              <p class="price">$440 MXN</p>
+              <p class="price">$490 MXN</p>
               <p class="description">Diseña un plato de cerámica a tu estilo y convierte una pieza cotidiana en una obra de arte.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Art on Plates')">Ver taller</button>
             </div>
           </article>
 
@@ -172,9 +172,9 @@
             <div class="product-body">
               <span class="tag">Ceramic Bloom</span>
               <h3>Taller</h3>
-              <p class="price">$490 MXN</p>
+              <p class="price">$500 MXN</p>
               <p class="description">Dale vida a un pequeño florero de cerámica con tu creatividad.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Ceramic Bloom')">Ver taller</button>
             </div>
           </article>
 
@@ -186,7 +186,7 @@
             <div class="product-body">
               <span class="tag">Little Ceramic </span>
               <h3>Taller</h3>
-              <p class="price">$390 MXN</p>
+              <p class="price">$400 MXN</p>
               <p class="description">Personaliza tu propia taza de cerámica con colores y diseños únicos.</p>
               <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
             </div>
@@ -199,7 +199,7 @@
             <div class="product-body">
               <span class="tag">Paint Your Soul</span>
               <h3>Taller</h3>
-              <p class="price">$440 MXN</p>
+              <p class="price">$490 MXN</p>
               <p class="description">Expresa tu creatividad pintando un lienzo desde cero en un ambiente relajado.</p>
               <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
             </div>
@@ -212,7 +212,7 @@
             <div class="product-body">
               <span class="tag">Two Canvases, One Story</span>
               <h3>Taller</h3>
-              <p class="price">$830 MXN</p>
+              <p class="price">$890 MXN</p>
               <p class="description">Comparte una experiencia creativa especial pintando dos lienzos que juntos cuentan una historia.</p>
               <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
             </div>
@@ -225,7 +225,7 @@
             <div class="product-body">
               <span class="tag">Mini Masterpiece</span>
               <h3>Taller</h3>
-              <p class="price">$340 MXN</p>
+              <p class="price">$390 MXN</p>
               <p class="description">Crea una pequeña obra de arte en un lienzo miniatura, perfecta para llevar a casa.</p>
               <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
             </div>
@@ -363,6 +363,7 @@
             <li><i data-lucide="instagram"></i> <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">@_tealovr777</a></li>
             <li><i data-lucide="facebook"></i> <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Ame Creative Studio</a></li>
             <li><i data-lucide="mail"></i> <a href="mailto:mm.gordillo@ebc.edu.mx">mm.gordillo@ebc.edu.mx</a></li>
+            <li><i data-lucide="map"></i> <a href="https://maps.app.goo.gl/88BJVfniw8D8nU5J6">Plaza Satelite</a></li>
             <li><i data-lucide="clock-3"></i> Martes a Sábado, 9:00 a 19:00</li>
           </ul>
         </aside>
@@ -376,6 +377,93 @@
     <p>© <span id="current-year"></span> AME CREATIVE STUDIO Todos los derechos reservados.</p>
     <a href="#inicio">Volver arriba ↑</a>
   </footer>
+
+  <!-- MODAL PARA LOS PRODUCTOS, SERVICIOS, ETC -->
+   <div id="modal-Art on Plates" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Art on Plates-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/plato.jpg" alt="Imagen Art on Plates">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Art on Plates')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Art on Plates-title">Art on Plates</h2>
+        <p class="price">$490 MXN</p>
+        <p>Diseña un plato de cerámica a tu estilo y convierte una pieza cotidiana en una obra de arte.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+         <li>Plato de Ceramica</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA LA TARJETA 2 -->
+   <div id="modal-Ceramic Bloom" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Ceramic Bloom-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/floreros.jpg" alt="Imagen Ceramic Bloom">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Ceramic Bloom')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Ceramic Bloom-title">Ceramic Bloom</h2>
+        <p class="price">$500 MXN</p>
+        <p>Dale vida a un pequeño florero de cerámica con tu creatividad.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+          <li>Florero de Ceramica</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- MODAL PARA LA TARJETA 3 -->
+   <div id="modal-Little Ceramic" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Little Ceramic-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/little.jpg" alt="Imagen Little Ceramic">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Little Ceramic')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Little Ceramic-title">Little Ceramic</h2>
+        <p class="price">$400 MXN</p>
+        <p>Personaliza tu propia taza de cerámica con colores y diseños únicos.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+          <li>Taza de Ceramica</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
 
   <script src="js/script.js"></script>
 
