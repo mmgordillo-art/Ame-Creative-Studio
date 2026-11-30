@@ -30,8 +30,9 @@
         <nav class="nav-AmeCreative">
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Servicios</a></li>
                 <li><a href="#about">About</a></li>
+                 <li><a href="#Opiniones">Opiniones</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
 
@@ -51,7 +52,7 @@
     <main> 
 
   <!--========SECCIÓN DEL HERO========-->
-<section class="intro" aria-labelledby="intro-title">
+<section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENUE AME CREATIVE</p>
       <h1 class="intro-title" id="intro-title">CONECTANDO Y CREANDO<br><span>CON ARTE</span></h1>
       <p class="intro-description">Universo inspirado en el arte de crear, descubrir e inspirarte.</p>
@@ -64,7 +65,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -188,7 +189,7 @@
               <h3>Taller</h3>
               <p class="price">$400 MXN</p>
               <p class="description">Personaliza tu propia taza de cerámica con colores y diseños únicos.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Little Ceramic')">Ver taller</button>
             </div>
           </article>
 
@@ -201,7 +202,7 @@
               <h3>Taller</h3>
               <p class="price">$490 MXN</p>
               <p class="description">Expresa tu creatividad pintando un lienzo desde cero en un ambiente relajado.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Paint Your Soul')">Ver taller</button>
             </div>
           </article>
 
@@ -214,7 +215,7 @@
               <h3>Taller</h3>
               <p class="price">$890 MXN</p>
               <p class="description">Comparte una experiencia creativa especial pintando dos lienzos que juntos cuentan una historia.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Two Canvases, One Story')">Ver taller</button>
             </div>
           </article>
 
@@ -227,7 +228,7 @@
               <h3>Taller</h3>
               <p class="price">$390 MXN</p>
               <p class="description">Crea una pequeña obra de arte en un lienzo miniatura, perfecta para llevar a casa.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver taller</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Mini Masterpiece')">Ver taller</button>
             </div>
           </article>
 
@@ -242,7 +243,7 @@
      <section id="diferenciador" class="unicos">
       <div class="container">
         <div class="section-heading reveal">
-          <h2>¿Por qué elegirnos?</h2>
+          <h2 id="about"> ¿Por qué elegirnos?</h2>
         </div>
 
 
@@ -286,7 +287,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">E X P E R I E N C I A S</p>
-          <h2>Lo que dicen nuestros clientes</h2>
+          <h2 id="Opiniones">Lo que dicen nuestros clientes</h2>
         </div>
 
 
@@ -437,6 +438,7 @@
   </div>
   
   <!-- MODAL PARA LA TARJETA 3 -->
+
    <div id="modal-Little Ceramic" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Little Ceramic-title">
     <div class="modal-panel">
       <div class="modal-image">
@@ -464,6 +466,100 @@
       </div>
     </div>
   </div>
+
+  <!-- MODAL PARA LA TARJETA 4 -->
+
+   <div id="modal-Paint Your Soul" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Paint Your Soul-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/tallerlienzo.jpg" alt="Imagen Paint Your Soul">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Paint Your Soul')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Paint Your Soul-title">Paint Your Soul</h2>
+        <p class="price">$490 MXN</p>
+        <p>Crea tu propia obra de arte y dale vida a tu imaginación.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+          <li>Lienzo y Caballete</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA LA TARJETA 5 -->
+
+
+   <div id="modal-Two Canvases, One Story" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Two Canvases, One Story-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/tallerlienzo2.jpg" alt="Imagen Two Canvases, One Story">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Two Canvases, One Story')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Two Canvases, One Story-title">Two Canvases, One Story</h2>
+        <p class="price">$890 MXN</p>
+        <p>Comparte una experiencia creativa especial pintando dos lienzos que juntos cuentan una historia.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+          <li>2 Lienzos y Caballete</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA LA TARJETA 6 -->
+
+    <div id="modal-Mini Masterpiece" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Mini Masterpiece-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/tlienzomini3.jpg" alt="Imagen Mini Masterpiece">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Mini Masterpiece')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Mini Masterpiece-title">Mini Masterpiece</h2>
+        <p class="price">$390 MXN</p>
+        <p>Crea una pequeña obra de arte en un lienzo miniatura, perfecta para llevar a casa.</p>
+        <h3>Materiales incluidos:</h3>
+        <ul>
+          <li>Lienzos mini y Caballete</li>
+          <li>Pinturas - Pinceles</li>
+          <li>Paleta para mezclar colores</li>
+          <li>Hoja de diseños inspo</li>
+          <li>Vaso con agua para la limpieza de los pinceles</li>
+          <li>Protector de mesa</li>
+          <li>Papel absorbente</li>
+          <li>Lapiz para hacer bocetos</li>
+          <li>Mandil</li>
+          <li>Snaks y 1 Bebida</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero saber mas sobre este taller')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+
 
   <script src="js/script.js"></script>
 
